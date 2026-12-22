@@ -1,0 +1,44 @@
+
+# Python virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment variables and secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Editor settings
+.vscode/
+
+# Local prediction database
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+
+# Dataset files - keep private unless redistribution is permitted
+data/raw/
+data/processed/
+
+# Downloaded AI model cache
+.cache/
+huggingface_cache/
+
+# Development files
+.ipynb_checkpoints/
+test.py
+*.tmp
+*.log
+
+# Local dependency backup
+requirements-local.txt
+
+# Operating system files
+Thumbs.db
+.DS_Store

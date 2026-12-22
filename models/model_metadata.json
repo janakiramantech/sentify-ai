@@ -1,0 +1,16 @@
+{
+    "best_model": "Logistic Regression",
+    "accuracy": 0.781227946365561,
+    "precision": 0.7195598137870088,
+    "recall": 0.7394484686991286,
+    "f1_score": 0.7273435960947139,
+    "cv_macro_f1": 0.7428201201326806,
+    "training_records": 11332,
+    "testing_records": 2834,
+    "total_records": 14166,
+    "sentiment_classes": [
+        "negative",
+        "neutral",
+        "positive"
+    ]
+}
